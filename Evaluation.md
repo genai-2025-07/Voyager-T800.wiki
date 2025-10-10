@@ -145,9 +145,9 @@ evaluate(
 )
 ```
 
-## My suggestions for evaluations
+# My suggestions for evaluations
 
-### 1. General G-Eval
+## 1. General G-Eval
 
 **G-Eval**
 
@@ -169,7 +169,7 @@ For a qualitative assessment of the answer, we use G-Eval (LLM-as-judge, GPT-4/o
 
 So here basically one LLM-as-a-judge call will evaluate the quality of the answer, its relevance and factual correctness of the tools called. This variant is easy and fast to implement, the only here is writing really good prompt. Though the task is extensive and hard, such models as GPT4 and bigger and better models have to handle it.
 
-### 2. G-Eval + Task Completion
+## 2. G-Eval + Task Completion
 
 **G-Eval**
 
@@ -201,7 +201,7 @@ Here we can divide different aspects of evaluation to 2 different methods and ma
 - a lot of not-certainty on the implementation of task completion
 - task completion should be better implemented as LLM as a judge -> +1 call -> more resources
 
-## Final words
+# Final words
 
 So basically we can make evaluation more reliable (maybe not :) ), but I think we will loose more then we will gain: time to implement and debug and refactor to work correctly, +1 call to LLM - time, money etc. 
 
