@@ -203,6 +203,6 @@ Here we can divide different aspects of evaluation to 2 different methods and ma
 
 # Final words
 
-So basically we can make evaluation more reliable (maybe not :) ), but I think we will loose more then we will gain: time to implement and debug and refactor to work correctly, +1 call to LLM - time, money etc. 
+So basically we can make evaluation more reliable using two-stage evaluation (maybe not :) ), but I think we will loose more then we will gain: time to implement and debug and refactor task completion to work correctly, +1 call to LLM - time, money etc. 
 
 That`s why I would suggest to start with General G-Eval.
